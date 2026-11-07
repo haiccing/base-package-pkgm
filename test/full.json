@@ -1,0 +1,9 @@
+{
+  "description": "Everything that runs in place: the modules' own tests, the swarms', the package's.",
+  "modules": true,
+  "swarms": true,
+  "tests": [
+    "modules-load",
+    "sets"
+  ]
+}

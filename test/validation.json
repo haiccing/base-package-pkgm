@@ -1,0 +1,9 @@
+{
+  "description": "The package as it is, nothing started.",
+  "modules": false,
+  "swarms": true,
+  "tests": [
+    "modules-load",
+    "sets"
+  ]
+}

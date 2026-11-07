@@ -1,14 +1,32 @@
 {
   "name": "base-package-pkgm",
-  "description": "The package manager: packages as self-contained folders, installed into the host's install folder, tested within the package. Node's built-ins only.",
+  "description": "The package manager: a package checked intact, deployed with its validation tests, its tests run bottom up; a swarm's codebase assembled into its master's package repository. The platform's pair, with HAICC. On Bare.",
   "private": true,
   "license": "MIT",
   "pkgm": {
     "package": "pkgm",
-    "requires": [],
-    "folders": [
-      "pear-full-square/pkgm-base-manager"
+    "modules": {
+      "ours": [
+        "pear-full-square/pkgm-base-manager"
+      ],
+      "third": 74
+    },
+    "swarms": [],
+    "tests": [
+      "modules-load",
+      "sets"
     ],
-    "hash": "cd28ada5126fe73b792286df80dbd25a74eb5c545a8b6fb6e166a9c80ad010c5"
+    "sets": [
+      "full",
+      "validation"
+    ],
+    "platform": false,
+    "unresolved": [
+      "pear-full-square/pkgm-base-manager: bmod",
+      "pear-full-square/pkgm-base-manager: dep-x",
+      "pear-full-square/pkgm-base-manager: dep-z",
+      "pear-full-square/pkgm-base-manager: dep-y"
+    ],
+    "hash": "c89dca72fece4104a38992822bfff852fa5889989b76eb27ba4487c427f0a039"
   }
 }
