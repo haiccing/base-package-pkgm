@@ -28,5 +28,7 @@
       "pear-full-square/pkgm-base-manager: dep-y"
     ],
     "hash": "c89dca72fece4104a38992822bfff852fa5889989b76eb27ba4487c427f0a039"
-  }
+  },
+  "status": "unknown",
+  "pending": []
 }
